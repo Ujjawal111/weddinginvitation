@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>पाणिग्रहण संस्कार • Ujjawal & Uma</title>
 
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Montserrat:wght@400;500;600&family=Rozha+One&family=Yatra+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Montserrat:wght@400;500;600;700&family=Rozha+One&family=Yatra+One&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -309,7 +309,7 @@
 
     .flip-card {
       background: transparent;
-      height: 290px;
+      height: 300px;
       perspective: 1000px;
       cursor: pointer;
     }
@@ -344,7 +344,7 @@
 
     .flip-front img {
       width: 100%;
-      height: 210px;
+      height: 215px;
       object-fit: cover;
     }
 
@@ -373,7 +373,7 @@
       background: linear-gradient(145deg, var(--royal-crimson), var(--deep-wine));
       color: var(--gold-light);
       transform: rotateY(180deg);
-      padding: 18px 12px;
+      padding: 16px 10px;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -396,18 +396,82 @@
 
     /* ROYAL SILK PATRIKA (EVENTS) */
     .patrika-section {
-      padding: 36px 20px;
+      padding: 36px 18px;
       background: var(--emerald-accent);
       color: var(--ivory-silk);
       text-align: center;
+    }
+
+    /* FEATURED SWARUCHI BHOJ GRAND CARD */
+    .featured-bhoj-card {
+      background: linear-gradient(145deg, #fffdf7 0%, #fff1d0 100%);
+      color: #2b1410;
+      border-radius: 24px;
+      padding: 26px 18px;
+      margin: 18px 0 26px 0;
+      border: 3.5px solid #ffd54f;
+      box-shadow: 0 0 32px rgba(255, 213, 79, 0.55), 0 18px 36px rgba(0,0,0,0.45);
+      position: relative;
+      animation: goldenGlowPulse 2.6s infinite ease-in-out;
+    }
+
+    @keyframes goldenGlowPulse {
+      0%, 100% { box-shadow: 0 0 24px rgba(255, 213, 79, 0.45), 0 16px 32px rgba(0,0,0,0.4); transform: scale(1); }
+      50% { box-shadow: 0 0 42px rgba(255, 213, 79, 0.85), 0 20px 38px rgba(0,0,0,0.5); transform: scale(1.015); }
+    }
+
+    .featured-ribbon {
+      display: inline-block;
+      background: linear-gradient(135deg, #b71c1c, #690b12);
+      color: #ffe082;
+      font-family: 'Rozha One', serif;
+      font-size: 0.88rem;
+      letter-spacing: 1px;
+      padding: 5px 18px;
+      border-radius: 20px;
+      border: 1.5px solid #ffd54f;
+      margin-bottom: 10px;
+    }
+
+    .featured-bhoj-title {
+      font-family: 'Yatra One', cursive;
+      font-size: 2.2rem;
+      color: var(--royal-crimson);
+      line-height: 1.15;
+    }
+
+    .featured-bhoj-date {
+      font-family: 'Rozha One', serif;
+      font-size: 1.1rem;
+      color: #8f4700;
+      margin-top: 8px;
+    }
+
+    .featured-bhoj-time {
+      display: inline-block;
+      background: #fff;
+      border: 1.5px solid #e6b85c;
+      border-radius: 12px;
+      padding: 7px 14px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--emerald-accent);
+      margin-top: 8px;
+    }
+
+    .featured-bhoj-place {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--royal-crimson);
+      margin-top: 10px;
     }
 
     .silk-card {
       background: var(--ivory-silk);
       color: #2b1410;
       border-radius: 20px;
-      padding: 22px 18px;
-      margin: 18px 0;
+      padding: 20px 16px;
+      margin: 16px 0;
       border: 2.5px solid var(--gold-foil);
       box-shadow: 0 14px 30px rgba(0,0,0,0.35);
       position: relative;
@@ -418,7 +482,7 @@
       background: var(--royal-crimson);
       color: var(--gold-light);
       font-family: 'Cinzel', serif;
-      font-size: 0.68rem;
+      font-size: 0.66rem;
       letter-spacing: 2px;
       padding: 4px 14px;
       border-radius: 15px;
@@ -427,12 +491,12 @@
 
     .silk-title {
       font-family: 'Yatra One', cursive;
-      font-size: 1.85rem;
+      font-size: 1.75rem;
       color: var(--royal-crimson);
     }
 
     .silk-time {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 600;
       color: var(--emerald-accent);
       margin-top: 6px;
@@ -446,17 +510,29 @@
 
     .silk-map-btn {
       display: inline-block;
-      margin-top: 14px;
-      padding: 9px 22px;
+      margin-top: 12px;
+      padding: 8px 20px;
       background: linear-gradient(135deg, var(--royal-crimson), #801320);
       color: var(--gold-light);
       text-decoration: none;
       border-radius: 24px;
       font-family: 'Cinzel', serif;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 700;
-      letter-spacing: 1.5px;
+      letter-spacing: 1.2px;
       border: 1px solid var(--gold-foil);
+    }
+
+    .baraat-note-box {
+      background: rgba(253, 246, 233, 0.96);
+      color: var(--royal-crimson);
+      border: 2px dashed var(--gold-foil);
+      border-radius: 16px;
+      padding: 16px 14px;
+      margin-top: 20px;
+      font-size: 0.84rem;
+      line-height: 1.6;
+      font-weight: 500;
     }
 
     /* COUNTDOWN, GALLERY & RSVP */
@@ -632,7 +708,7 @@
             </div>
             <div class="flip-back">
               <h4>चिरंजीवी उज्ज्वल</h4>
-              <p>सुपुत्र:<br><strong>श्री विनोद पाटीदार</strong><br>(S/o Vinod Patidar)<br><br>निवासी: सिंदोदा</p>
+              <p>सुपुत्र:<br><strong>श्री विनोद पाटीदार</strong><br>(S/o Vinod Patidar)<br><br>निवासी: सिन्दौड़ा (Sindoda)</p>
             </div>
           </div>
         </div>
@@ -648,31 +724,88 @@
             </div>
             <div class="flip-back">
               <h4>आयुष्मती उमा</h4>
-              <p>सुपुत्री:<br><strong>श्री अंतर पाटीदार</strong><br>(D/o Anter Patidar)<br><br>निवासी: सिंदोदा</p>
+              <p>सुपुत्री:<br><strong>श्री अंतर पाटीदार</strong><br>(D/o Anter Patidar)<br><br>निवासी: देहरियासाहू (Dehariyasahu)</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- CEREMONIES SECTION WITH EXACT GOOGLE MAPS LINKS -->
     <section class="patrika-section">
       <div class="sec-hindi" style="color:var(--gold-light);">मांगलिक कार्यक्रम</div>
       <div class="sec-eng" style="color:#d4edea;">AUSPICIOUS CEREMONIES</div>
 
-      <div class="silk-card">
-        <span class="silk-badge">CEREMONY I</span>
-        <div class="silk-title">हल्दी समारोह (Haldi)</div>
-        <div class="silk-time">रविवार, 14 फरवरी 2027 • शाम 07:00 बजे</div>
-        <div class="silk-place">📍 स्थान: सिंदोदा (Sindoda)</div>
-        <a href="https://maps.google.com/?q=Sindoda" target="_blank" class="silk-map-btn">गूगल मैप लोकेशन 📍</a>
+      <!-- MOST HIGHLIGHTED: SWARUCHI BHOJ -->
+      <div class="featured-bhoj-card">
+        <span class="featured-ribbon">✦ विशेष आमंत्रण • स्नेहभोज ✦</span>
+        <div class="featured-bhoj-title">स्वरुचि भोज</div>
+        <div class="featured-bhoj-date">15 फरवरी 2027 (सोमवार)</div>
+        <div class="featured-bhoj-time">⏰ सुबह 11:00 बजे से 4:00 बजे तक</div>
+        <div class="featured-bhoj-place">📍 पाटीदार धर्मशाला, सिन्दौड़ा</div>
+        <div style="margin-top:14px;">
+          <a href="https://maps.app.goo.gl/ZcpkE9jecWG9Z5BW9?g_st=ic" target="_blank" class="silk-map-btn" style="font-size:0.78rem; padding:10px 24px;">धर्मशाला लोकेशन देखें 📍</a>
+        </div>
       </div>
 
+      <!-- 1. MATA PUJAN -->
       <div class="silk-card">
-        <span class="silk-badge">CEREMONY II</span>
-        <div class="silk-title">शुभ विवाह (The Wedding)</div>
-        <div class="silk-time">मंगलवार, 16 फरवरी 2027 • शाम 04:00 बजे</div>
-        <div class="silk-place">📍 स्थान: सिंदोदा (Sindoda)</div>
-        <a href="https://maps.google.com/?q=Sindoda" target="_blank" class="silk-map-btn">गूगल मैप लोकेशन 📍</a>
+        <span class="silk-badge">13 FEBRUARY 2027 • शनिवार</span>
+        <div class="silk-title">श्री माता पूजन</div>
+        <div class="silk-time">प्रातः 9:00 बजे</div>
+        <div class="silk-place">📍 निज निवास, सिन्दौड़ा (Sindoda)</div>
+        <a href="https://maps.app.goo.gl/BSwRRr7JifubcEG89?g_st=ic" target="_blank" class="silk-map-btn">सिन्दौड़ा लोकेशन 📍</a>
+      </div>
+
+      <!-- 2. HALDI -->
+      <div class="silk-card">
+        <span class="silk-badge">14 FEBRUARY 2027 • रविवार</span>
+        <div class="silk-title">हल्दी समारोह (Haldi)</div>
+        <div class="silk-time">प्रातः 8:00 बजे</div>
+        <div class="silk-place">📍 निज निवास, सिन्दौड़ा (Sindoda)</div>
+        <a href="https://maps.app.goo.gl/BSwRRr7JifubcEG89?g_st=ic" target="_blank" class="silk-map-btn">सिन्दौड़ा लोकेशन 📍</a>
+      </div>
+
+      <!-- 3. GANESH PUJAN -->
+      <div class="silk-card">
+        <span class="silk-badge">14 FEBRUARY 2027 • रविवार</span>
+        <div class="silk-title">श्री गणेश पूजन</div>
+        <div class="silk-time">दोपहर 1:30 बजे</div>
+        <div class="silk-place">📍 निज निवास, सिन्दौड़ा (Sindoda)</div>
+        <a href="https://maps.app.goo.gl/BSwRRr7JifubcEG89?g_st=ic" target="_blank" class="silk-map-btn">सिन्दौड़ा लोकेशन 📍</a>
+      </div>
+
+      <!-- 4. SHUBH MANDAP -->
+      <div class="silk-card">
+        <span class="silk-badge">14 FEBRUARY 2027 • रविवार</span>
+        <div class="silk-title">शुभ मण्डप</div>
+        <div class="silk-time">सायं 6:00 बजे</div>
+        <div class="silk-place">📍 निज निवास, सिन्दौड़ा (Sindoda)</div>
+        <a href="https://maps.app.goo.gl/BSwRRr7JifubcEG89?g_st=ic" target="_blank" class="silk-map-btn">सिन्दौड़ा लोकेशन 📍</a>
+      </div>
+
+      <!-- 5. SANGEET -->
+      <div class="silk-card">
+        <span class="silk-badge">15 FEBRUARY 2027 • सोमवार</span>
+        <div class="silk-title">संगीत संध्या (Sangeet)</div>
+        <div class="silk-time">सायं 8:00 बजे</div>
+        <div class="silk-place">📍 निज निवास, सिन्दौड़ा (Sindoda)</div>
+        <a href="https://maps.app.goo.gl/BSwRRr7JifubcEG89?g_st=ic" target="_blank" class="silk-map-btn">सिन्दौड़ा लोकेशन 📍</a>
+      </div>
+
+      <!-- 6. SHUBH LAGNA -->
+      <div class="silk-card">
+        <span class="silk-badge">16 FEBRUARY 2027 • मंगलवार</span>
+        <div class="silk-title">शुभ लग्न (Wedding)</div>
+        <div class="silk-time">प्रातः 11:00 बजे</div>
+        <div class="silk-place">📍 देहरियासाहू (Dehariyasahu)</div>
+        <a href="https://maps.app.goo.gl/BPrnZkYRGVbJTXBa8?g_st=ic" target="_blank" class="silk-map-btn">देहरियासाहू लोकेशन 📍</a>
+      </div>
+
+      <!-- BARAAT NOTE -->
+      <div class="baraat-note-box">
+        <strong>विशेष सूचना (नोट):</strong><br>
+        बारात व्याईजी सा. श्री गंगाराम जी / श्री अन्तरसिंह जी हिंगोनिया के यहाँ ता. 16 फरवरी 2027 को सुबह 6:00 बजे देहरियासाहू जायेगी।
       </div>
     </section>
 
@@ -705,7 +838,7 @@
       </div>
 
       <p style="font-family:'Cinzel',serif; font-size:0.72rem; letter-spacing:2px; color:var(--royal-crimson); margin-top:26px; font-weight:700;">
-        दर्शनाभिलाषी: समस्त पाटीदार परिवार • सिंदोदा
+        दर्शनाभिलाषी: समस्त पाटीदार परिवार • सिन्दौड़ा
       </p>
     </section>
 
@@ -736,7 +869,7 @@
     }
 
     function updateCountdown() {
-      const weddingDate = new Date('February 16, 2027 16:00:00').getTime();
+      const weddingDate = new Date('February 16, 2027 11:00:00').getTime();
       const diff = weddingDate - Date.now();
       if (diff > 0) {
         document.getElementById('d').innerText = Math.floor(diff / (1000 * 60 * 60 * 24));
